@@ -1,3 +1,6 @@
+// fdopen() and hstrerror() are not ISO C: ask glibc for them even with -std=c99
+#define _DEFAULT_SOURCE
+
 #include "ftp.h"
 
 #include <arpa/inet.h>
