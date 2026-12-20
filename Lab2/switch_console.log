@@ -1,411 +1,0 @@
-
---- TX 12:56:16 ---
-
---- RX 12:56:19 ---
-
-[9999B[[m[36madmin[m@[m[32mMikroTik[m] > 
---- TX 12:56:19 ---
-
---- RX 12:56:19 ---
-
-[9999B[[m[36madmin[m@[m[32mMikroTik[m] > 
---- TX 13:08:00 ---
-/system reset-configuration
---- RX 13:08:06 ---
-/system reset-configuration[[m[36madmin[m@[m[32mMikroTik[m] > [m[36m/system[m [m[35mreset-configuration[m
-Dangerous! Reset anyway? [y/N]: 
-
---- TX 13:08:06 ---
-y
---- RX 13:08:10 ---
-y
-system configuration will be reset
-
-
-Rebooting...
-Stopping services...
-7[;49r[m8Restarting system.
-
-BootROM 1.41
-Booting from SPI flash
-BootROM: Image checksum verification PASSED
-
---- TX 13:08:10 ---
-
---- RX 13:08:15 ---
-
-
-RouterBOOT booter 6.43.16
-
-CRS326-24G-2S+
-
-CPU frequency: 800 MHz
-  Memory size: 512 MiB
- Storage size:  16 MiB
-
-Press any key within 2 seconds to enter setup..
-
-loading kernel...
---- TX 13:09:15 ---
-
---- RX 13:09:18 ---
-
-[1;1H[H[JcMikroTik 6.43.16 (long-term)
-MikroTik Login: 
---- TX 13:09:18 ---
-admin+ct
---- RX 13:09:21 ---
-admin+ctPassword: 
---- TX 13:09:21 ---
-
---- RX 13:09:29 ---
-
-
-
-
-
-
-
-
-
-  MMM      MMM       KKK                          TTTTTTTTTTT      KKK
-  MMMM    MMMM       KKK                          TTTTTTTTTTT      KKK
-  MMM MMMM MMM  III  KKK  KKK  RRRRRR     OOOOOO      TTT     III  KKK  KKK
-  MMM  MM  MMM  III  KKKKK     RRR  RRR  OOO  OOO     TTT     III  KKKKK
-  MMM      MMM  III  KKK KKK   RRRRRR    OOO  OOO     TTT     III  KKK KKK
-  MMM      MMM  III  KKK  KKK  RRR  RRR   OOOOOO      TTT     III  KKK  KKK
-
-  MikroTik RouterOS 6.43.16 (c) 1999-2018       http://www.mikrotik.com/
-
-[?]             Gives the list of available commands
-command [?]     Gives help on the command and list of arguments
-
-[Tab]           Completes the command/word. If the input is ambiguous,
-                a second [Tab] gives possible options
-
-/               Move up to base level
-..              Move up one level
-/command        Use command at the base level
-The following default configuration has been installed on your router:
--------------------------------------------------------------------------------
-Switch mode:
- * all interfaces switched;
-LAN Configuration:
-
--------------------------------------------------------------------------------
-You can type "v" to see the exact commands that are used to add and remove
-this default configuration, or you can view them later with
-'/system default-configuration print' command.
-To remove this default configuration type "r" or hit any other key to continue.
-If you are connected using the above IP and you remove it, you will be disconnected.
-
---- TX 13:09:29 ---
-
---- RX 13:09:29 ---
-
-Confirming configuration
-[9999B[9999B[9999B[admin@MikroTik] > 
---- TX 13:15:05 ---
-/interface bridge add name=bridge110
---- RX 13:15:06 ---
-/interface bridge add name=bridge110
-[9999B[admin@MikroTik] > 
---- TX 13:15:06 ---
-/interface bridge add name=bridge111
---- RX 13:15:06 ---
-/interface bridge add name=bridge111
-[9999B[admin@MikroTik] > 
---- TX 13:15:06 ---
-/interface bridge port remove [find interface=ether3]
---- RX 13:15:06 ---
-/interface bridge port remove [find interface=ether3]
-[9999B[admin@MikroTik] > 
---- TX 13:15:06 ---
-/interface bridge port remove [find interface=ether4]
---- RX 13:15:07 ---
-/interface bridge port remove [find interface=ether4]
-[9999B[admin@MikroTik] > 
---- TX 13:15:07 ---
-/interface bridge port remove [find interface=ether2]
---- RX 13:15:07 ---
-/interface bridge port remove [find interface=ether2]
-[9999B[admin@MikroTik] > 
---- TX 13:15:07 ---
-/interface bridge port add bridge=bridge110 interface=ether3
---- RX 13:15:07 ---
-/interface bridge port add bridge=bridge110 interface=ether3
-[9999B[admin@MikroTik] > 
---- TX 13:15:07 ---
-/interface bridge port add bridge=bridge110 interface=ether4
---- RX 13:15:08 ---
-/interface bridge port add bridge=bridge110 interface=ether4
-[9999B[admin@MikroTik] > 
---- TX 13:15:08 ---
-/interface bridge port add bridge=bridge111 interface=ether2
---- RX 13:15:08 ---
-/interface bridge port add bridge=bridge111 interface=ether2
-[9999B[admin@MikroTik] > 
---- TX 13:15:08 ---
-/interface bridge print
---- RX 13:15:09 ---
-/interface bridge print
-Flags: X - disabled, R - running 
- 0 R ;;; defconf
-     name="bridge" mtu=auto actual-mtu=1500 l2mtu=1592 arp=enabled 
-     arp-timeout=auto mac-address=C4:AD:34:1C:8D:2B protocol-mode=rstp 
-     fast-forward=yes igmp-snooping=no auto-mac=no 
-     admin-mac=C4:AD:34:1C:8D:2B ageing-time=5m priority=0x8000 
-     max-message-age=20s forward-delay=15s transmit-hold-count=6 
-     vlan-filtering=no dhcp-snooping=no 
-
- 1 R name="bridge110" mtu=auto actual-mtu=1500 l2mtu=1592 arp=enabled 
-     arp-timeout=auto mac-address=C4:AD:34:1C:8D:2D protocol-mode=rstp 
-     fast-forward=yes igmp-snooping=no auto-mac=yes ageing-time=5m 
-     priority=0x8000 max-message-age=20s forward-delay=15s 
-     transmit-hold-count=6 vlan-filtering=no dhcp-snooping=no 
-
- 2 R name="bridge111" mtu=auto actual-mtu=1500 l2mtu=1592 arp=enabled 
-     arp-timeout=auto mac-address=C4:AD:34:1C:8D:2C protocol-mode=rstp 
-     fast-forward=yes igmp-snooping=no auto-mac=yes ageing-time=5m 
-     priority=0x8000 max-message-age=20s forward-delay=15s 
-     transmit-hold-count=6 vlan-filtering=no dhcp-snooping=no 
-[9999B[admin@MikroTik] > 
---- TX 13:15:09 ---
-/interface bridge port print brief
---- RX 13:15:15 ---
-/interface bridge port print brief
-Flags: X - disabled, I - inactive, D - dynamic, H - hw-offload [K
- #     INTERFACE     BRIDGE        HW  PVID PR  PATH-COST INTERNA...    HORIZON[K
- 0 I H ;;; defconf[K
-       ether1        bridge        yes    1 0x         10         10       none[K
- 1   H ;;; defconf[K
-       ether5        bridge        yes    1 0x         10         10       none[K
- 2   H ;;; defconf[K
-       ether6        bridge        yes    1 0x         10         10       none[K
- 3 I H ;;; defconf[K
-       ether7        bridge        yes    1 0x         10         10       none[K
- 4 I H ;;; defconf[K
-       ether8        bridge        yes    1 0x         10         10       none[K
- 5 I H ;;; defconf[K
-       ether9        bridge        yes    1 0x         10         10       none[K
- 6 I H ;;; defconf[K
-       ether10       bridge        yes    1 0x         10         10       none[K
- 7 I H ;;; defconf[K
-       ether11       bridge        yes    1 0x         10         10       none[K
- 8 I H ;;; defconf[K
-       ether12       bridge        yes    1 0x         10         10       none[K
- 9 I H ;;; defconf[K
-       ether13       bridge        yes    1 0x         10         10       none[K
-10 I H ;;; defconf[K
-       ether14       bridge        yes    1 0x         10         10       none[K
--- [Q quit|D dump|down][K
---- TX 13:15:41 ---
-q
---- RX 13:15:43 ---
-[K
-[9999B[admin@MikroTik] > 
---- TX 13:15:44 ---
-
---- RX 13:15:46 ---
-
-[9999B[admin@MikroTik] > 
---- TX 13:15:46 ---
-/interface bridge port print brief without-paging
---- RX 13:15:46 ---
-/interface bridge port print brief without-paging
-Flags: X - disabled, I - inactive, D - dynamic, H - hw-offload 
- #     INTERFACE     BRIDGE        HW  PVID PR  PATH-COST INTERNA...    HORIZON
- 0 I H ;;; defconf
-       ether1        bridge        yes    1 0x         10         10       none
- 1   H ;;; defconf
-       ether5        bridge        yes    1 0x         10         10       none
- 2   H ;;; defconf
-       ether6        bridge        yes    1 0x         10         10       none
- 3 I H ;;; defconf
-       ether7        bridge        yes    1 0x         10         10       none
- 4 I H ;;; defconf
-       ether8        bridge        yes    1 0x         10         10       none
- 5 I H ;;; defconf
-       ether9        bridge        yes    1 0x         10         10       none
- 6 I H ;;; defconf
-       ether10       bridge        yes    1 0x         10         10       none
- 7 I H ;;; defconf
-       ether11       bridge        yes    1 0x         10         10       none
- 8 I H ;;; defconf
-       ether12       bridge        yes    1 0x         10         10       none
- 9 I H ;;; defconf
-       ether13       bridge        yes    1 0x         10         10       none
-10 I H ;;; defconf
-       ether14       bridge        yes    1 0x         10         10       none
-11 I H ;;; defconf
-       ether15       bridge        yes    1 0x         10         10       none
-12 I H ;;; defconf
-       ether16       bridge        yes    1 0x         10         10       none
-13 I H ;;; defconf
-       ether17       bridge        yes    1 0x         10         10       none
-14 I H ;;; defconf
-       ether18       bridge        yes    1 0x         10         10       none
-15 I H ;;; defconf
-       ether19       bridge        yes    1 0x         10         10       none
-16 I H ;;; defconf
-       ether20       bridge        yes    1 0x         10         10       none
-17 I H ;;; defconf
-       ether21       bridge        yes    1 0x         10         10       none
-18 I H ;;; defconf
-       ether22       bridge        yes    1 0x         10         10       none
-19 I H ;;; defconf
-       ether23       bridge        yes    1 0x         10         10       none
-20 I H ;;; defconf
-       ether24       bridge        yes    1 0x         10         10       none
-21 I H ;;; defconf
-       sfp-sfpplus1  bridge        yes    1 0x         10         10       none
-22 I H ;;; defconf
-       sfp-sfpplus2  bridge        yes    1 0x         10         10       none
-23     ether3        bridge110     yes    1 0x         10         10       none
-24     ether4        bridge110     yes    1 0x         10         10       none
-25     ether2        bridge111     yes    1 0x         10         10       none
-
-[9999B[admin@MikroTik] > 
---- TX 13:15:46 ---
-/interface bridge print brief without-paging
---- RX 13:15:47 ---
-/interface bridge print brief without-paging
-Flags: X - disabled, R - running 
- #   NAME                                                  MTU ACTUAL-MTU L2MTU
- 0 R ;;; defconf
-     bridge                                               auto       1500  1592
- 1 R bridge110                                            auto       1500  1592
- 2 R bridge111                                            auto       1500  1592
-
-[9999B[admin@MikroTik] > 
---- TX 13:23:00 ---
-/interface bridge port remove [find interface=ether5]
---- RX 13:23:00 ---
-/interface bridge port remove [find interface=ether5]
-[9999B[admin@MikroTik] > 
---- TX 13:23:00 ---
-/interface bridge port add bridge=bridge111 interface=ether5
---- RX 13:23:01 ---
-/interface bridge port add bridge=bridge111 interface=ether5
-[9999B[admin@MikroTik] > 
---- TX 13:23:01 ---
-/interface bridge port remove [find interface=ether6]
---- RX 13:23:01 ---
-/interface bridge port remove [find interface=ether6]
-[9999B[admin@MikroTik] > 
---- TX 13:23:01 ---
-/interface bridge port add bridge=bridge111 interface=ether6
---- RX 13:23:01 ---
-/interface bridge port add bridge=bridge111 interface=ether6
-[9999B[admin@MikroTik] > 
---- TX 13:23:01 ---
-/interface bridge port print brief
---- RX 13:23:08 ---
-/interface bridge port print brief
-Flags: X - disabled, I - inactive, D - dynamic, H - hw-offload [K
- #     INTERFACE     BRIDGE        HW  PVID PR  PATH-COST INTERNA...    HORIZON[K
- 0 I H ;;; defconf[K
-       ether1        bridge        yes    1 0x         10         10       none[K
- 1 I H ;;; defconf[K
-       ether7        bridge        yes    1 0x         10         10       none[K
- 2 I H ;;; defconf[K
-       ether8        bridge        yes    1 0x         10         10       none[K
- 3 I H ;;; defconf[K
-       ether9        bridge        yes    1 0x         10         10       none[K
- 4 I H ;;; defconf[K
-       ether10       bridge        yes    1 0x         10         10       none[K
- 5 I H ;;; defconf[K
-       ether11       bridge        yes    1 0x         10         10       none[K
- 6 I H ;;; defconf[K
-       ether12       bridge        yes    1 0x         10         10       none[K
- 7 I H ;;; defconf[K
-       ether13       bridge        yes    1 0x         10         10       none[K
- 8 I H ;;; defconf[K
-       ether14       bridge        yes    1 0x         10         10       none[K
- 9 I H ;;; defconf[K
-       ether15       bridge        yes    1 0x         10         10       none[K
-10 I H ;;; defconf[K
-       ether16       bridge        yes    1 0x         10         10       none[K
--- [Q quit|D dump|down][K
---- TX 13:23:08 ---
- 
---- RX 13:23:11 ---
-11 I H ;;; defconf[K
-       ether17       bridge        yes    1 0x         10         10       none[K
-12 I H ;;; defconf[K
-       ether18       bridge        yes    1 0x         10         10       none[K
-13 I H ;;; defconf[K
-       ether19       bridge        yes    1 0x         10         10       none[K
-14 I H ;;; defconf[K
-       ether20       bridge        yes    1 0x         10         10       none[K
-15 I H ;;; defconf[K
-       ether21       bridge        yes    1 0x         10         10       none[K
-16 I H ;;; defconf[K
-       ether22       bridge        yes    1 0x         10         10       none[K
-17 I H ;;; defconf[K
-       ether23       bridge        yes    1 0x         10         10       none[K
-18 I H ;;; defconf[K
-       ether24       bridge        yes    1 0x         10         10       none[K
-19 I H ;;; defconf[K
-       sfp-sfpplus1  bridge        yes    1 0x         10         10       none[K
-20 I H ;;; defconf[K
-       sfp-sfpplus2  bridge        yes    1 0x         10         10       none[K
-21     ether3        bridge110     yes    1 0x         10         10       none[K
-22     ether4        bridge110     yes    1 0x         10         10       none[K
-23     ether2        bridge111     yes    1 0x         10         10       none[K
-24     ether5        bridge111     yes    1 0x         10         10       none[K
--- [Q quit|D dump|up|down][K
---- TX 13:23:11 ---
- 
---- RX 13:23:11 ---
-25     ether6        bridge111     yes    1 0x         10         10       none[K
-[K
-[9999B[admin@MikroTik] > 
---- TX 13:30:00 ---
-/export
---- RX 13:30:04 ---
-/export
-# jan/02/1970 00:21:41 by RouterOS 6.43.16
-# software id = 72UA-GL68
-#
-# model = CRS326-24G-2S+
-# serial number = 94550BE274B1
-/interface bridge
-add admin-mac=C4:AD:34:1C:8D:2B auto-mac=no comment=defconf name=bridge
-add name=bridge110
-add name=bridge111
-/interface wireless security-profiles
-set [ find default=yes ] supplicant-identity=MikroTik
-/interface bridge port
-add bridge=bridge comment=defconf interface=ether1
-add bridge=bridge comment=defconf interface=ether7
-add bridge=bridge comment=defconf interface=ether8
-add bridge=bridge comment=defconf interface=ether9
-add bridge=bridge comment=defconf interface=ether10
-add bridge=bridge comment=defconf interface=ether11
-add bridge=bridge comment=defconf interface=ether12
-add bridge=bridge comment=defconf interface=ether13
-add bridge=bridge comment=defconf interface=ether14
-add bridge=bridge comment=defconf interface=ether15
-add bridge=bridge comment=defconf interface=ether16
-add bridge=bridge comment=defconf interface=ether17
-add bridge=bridge comment=defconf interface=ether18
-add bridge=bridge comment=defconf interface=ether19
-add bridge=bridge comment=defconf interface=ether20
-add bridge=bridge comment=defconf interface=ether21
-add bridge=bridge comment=defconf interface=ether22
-add bridge=bridge comment=defconf interface=ether23
-add bridge=bridge comment=defconf interface=ether24
-add bridge=bridge comment=defconf interface=sfp-sfpplus1
-add bridge=bridge comment=defconf interface=sfp-sfpplus2
-add bridge=bridge110 interface=ether3
-add bridge=bridge110 interface=ether4
-add bridge=bridge111 interface=ether2
-add bridge=bridge111 interface=ether5
-add bridge=bridge111 interface=ether6
-/ip address
-add address=192.168.88.1/24 comment=defconf interface=bridge network=\
-    192.168.88.0
-/system routerboard settings
-set boot-os=router-os
-[9999B[admin@MikroTik] > 
