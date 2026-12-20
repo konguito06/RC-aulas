@@ -1,8 +1,0 @@
-/ping 172.16.111.1 count=3
-  SEQ HOST                                     SIZE TTL TIME  STATUS           
-    0 172.16.111.1                               56  64 0ms  
-    1 172.16.111.1                               56  64 0ms  
-    2 172.16.111.1                               56  64 0ms  
-    sent=3 received=3 packet-loss=0% min-rtt=0ms avg-rtt=0ms max-rtt=0ms 
-
-[admin@MikroTik] > 

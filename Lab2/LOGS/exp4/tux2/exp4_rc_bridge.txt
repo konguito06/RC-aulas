@@ -1,4 +1,0 @@
-/interface bridge print without-paging
-Flags: X - disabled, R - running 
-
-[admin@MikroTik] > 

@@ -1,621 +1,0 @@
-
---- TX 13:50:31 ---
-
---- RX 13:50:34 ---
-
-[9999B[[m[36madmin[m@[m[32mMikroTik[m] > 
---- TX 13:50:34 ---
-
---- RX 13:50:34 ---
-
-[9999B[[m[36madmin[m@[m[32mMikroTik[m] > 
---- TX 13:50:35 ---
-/system identity print
---- RX 13:50:35 ---
-/system identity print[[m[36madmin[m@[m[32mMikroTik[m] > [m[36m/system[m [m[36midentity[m [m[35mprint[m
-  name: MikroTik
-[9999B[[m[36madmin[m@[m[32mMikroTik[m] > 
---- TX 13:50:35 ---
-/interface print without-paging
---- RX 13:50:35 ---
-/interface print without-paging[[m[36madmin[m@[m[32mMikroTik[m] > [m[36m/interface[m [m[35mprint[m [m[32mwithout-paging[m
-Flags: [m[1mD[m - dynamic, [m[1mX[m - disabled, [m[1mR[m - running, [m[1mS[m - slave 
-[m[1m #     NAME                                TYPE       ACTUAL-MTU L2MTU  MAX-L2MTU
-[m 0  [m[1mR[m  ether1                              ether            1500  1598       8156
- 1  [m[1mRS[m ether2                              ether            1500  1598       8156
- 2   [m[1mS[m ether3                              ether            1500  1598       8156
- 3   [m[1mS[m ether4                              ether            1500  1598       8156
- 4   [m[1mS[m ether5                              ether            1500  1598       8156
- 5   [m[1mS[m ether6                              ether            1500  1598       8156
- 6   [m[1mS[m ether7                              ether            1500  1598       8156
- 7   [m[1mS[m ether8                              ether            1500  1598       8156
- 8   [m[1mS[m ether9                              ether            1500  1598       8156
- 9   [m[1mS[m ether10                             ether            1500  1598       8156
-10   [m[1mS[m sfp1                                ether            1500  1600       8158
-11  [m[1mR[m  ;;; defconf
-       bridge                              bridge           1500  1598
-
-[9999B[[m[36madmin[m@[m[32mMikroTik[m] > 
---- TX 13:50:35 ---
-/system reset-configuration
---- RX 13:50:43 ---
-/system reset-configuration[[m[36madmin[m@[m[32mMikroTik[m] > [m[36m/system[m [m[35mreset-configuration[m
-Dangerous! Reset anyway? [y/N]: 
-
---- TX 13:50:43 ---
-y
---- RX 13:50:47 ---
-y
-system configuration will be reset
-
-
-Rebooting...
-Stopping services...
-7[;49r[m8Restarting system.
-
---- TX 13:50:47 ---
-
---- RX 13:50:53 ---
-
-
-RouterBOOT booter 6.43.16
-
-RouterBOARD 3011UiAS
-
-CPU frequency: 1400 MHz
-  Memory size: 1024 MiB
-    NAND size: 128 MiB
-
-Press any key within 2 seconds to enter setup..
-
-loading kernel...
---- TX 13:51:53 ---
-
---- RX 13:51:56 ---
-
-[1;1H[H[JcMikroTik 6.43.16 (long-term)
-MikroTik Login: 
---- TX 13:51:56 ---
-admin+ct
---- RX 13:51:59 ---
-admin+ct
-Password: 
---- TX 13:51:59 ---
-
---- RX 13:52:07 ---
-
-
-
-
-
-
-
-
-
-  MMM      MMM       KKK                          TTTTTTTTTTT      KKK
-  MMMM    MMMM       KKK                          TTTTTTTTTTT      KKK
-  MMM MMMM MMM  III  KKK  KKK  RRRRRR     OOOOOO      TTT     III  KKK  KKK
-  MMM  MM  MMM  III  KKKKK     RRR  RRR  OOO  OOO     TTT     III  KKKKK
-  MMM      MMM  III  KKK KKK   RRRRRR    OOO  OOO     TTT     III  KKK KKK
-  MMM      MMM  III  KKK  KKK  RRR  RRR   OOOOOO      TTT     III  KKK  KKK
-
-  MikroTik RouterOS 6.43.16 (c) 1999-2018       http://www.mikrotik.com/
-
-[?]             Gives the list of available commands
-command [?]     Gives help on the command and list of arguments
-
-[Tab]           Completes the command/word. If the input is ambiguous,
-                a second [Tab] gives possible options
-
-/               Move up to base level
-..              Move up one level
-/command        Use command at the base level
-The following default configuration has been installed on your router:
--------------------------------------------------------------------------------
-RouterMode:
- * WAN port is protected by firewall and enabled DHCP client
- * Ethernet interfaces (except WAN port ether1) are part of LAN bridge
-LAN Configuration:
-    IP address 192.168.88.1/24 is set on bridge (LAN port)
-    DHCP Server: enabled;
-WAN (gateway) Configuration:
-    gateway:  ether1 ;
-    ip4 firewall:  enabled;
-    NAT:   enabled;
-    DHCP Client: enabled;
-    DNS: enabled;
-
--------------------------------------------------------------------------------
-You can type "v" to see the exact commands that are used to add and remove
-this default configuration, or you can view them later with
-'/system default-configuration print' command.
-To remove this default configuration type "r" or hit any other key to continue.
-If you are connected using the above IP and you remove it, you will be disconnected.
-
---- TX 13:52:07 ---
-
---- RX 13:52:07 ---
-
-Confirming configuration
-[9999B[9999B[9999B[admin@MikroTik] > 
---- TX 13:52:07 ---
-/ip address print without-paging
---- RX 13:52:07 ---
-[admin@MikroTik] > [K/ip address print without-paging
-Flags: X - disabled, I - invalid, D - dynamic 
- #   ADDRESS            NETWORK         INTERFACE                              
- 0   ;;; defconf
-     192.168.88.1/24    192.168.88.0    bridge                                 
-
-[9999B[admin@MikroTik] > 
---- TX 13:52:07 ---
-/ip address remove [find address="192.168.88.1/24"]
---- RX 13:52:08 ---
-/ip address remove [find address="192.168.88.1/24"]
-[9999B[admin@MikroTik] > 
---- TX 13:52:08 ---
-/ip address add address=172.16.1.119/24 interface=ether1
---- RX 13:52:08 ---
-/ip address add address=172.16.1.119/24 interface=ether1
-[9999B[admin@MikroTik] > 
---- TX 13:52:08 ---
-/ip address add address=172.16.111.254/24 interface=ether2
---- RX 13:52:08 ---
-/ip address add address=172.16.111.254/24 interface=ether2
-[9999B[admin@MikroTik] > 
---- TX 13:52:08 ---
-/ip route add dst-address=0.0.0.0/0 gateway=172.16.1.254
---- RX 13:52:09 ---
-/ip route add dst-address=0.0.0.0/0 gateway=172.16.1.254
-[9999B[admin@MikroTik] > 
---- TX 13:52:09 ---
-/ip route add dst-address=172.16.110.0/24 gateway=172.16.111.253
---- RX 13:52:09 ---
-/ip route add dst-address=172.16.110.0/24 gateway=172.16.111.
-253
-[9999B[admin@MikroTik] > 
---- TX 13:52:09 ---
-/ip firewall nat print without-paging
---- RX 13:52:10 ---
-/ip firewall nat print without-paging
-Flags: X - disabled, I - invalid, D - dynamic 
- 0    ;;; defconf: masquerade
-      chain=srcnat action=masquerade out-interface-list=WAN 
-      ipsec-policy=out,none 
-
-[9999B[admin@MikroTik] > 
---- TX 13:52:10 ---
-/ip firewall filter print without-paging
---- RX 13:52:10 ---
-/ip firewall filter print without-paging
-Flags: X - disabled, I - invalid, D - dynamic 
- 0  D ;;; special dummy rule to show fasttrack counters
-      chain=forward action=passthrough 
-
- 1    ;;; defconf: accept established,related,untracked
-      chain=input action=accept 
-      connection-state=established,related,untracked 
-
- 2    ;;; defconf: drop invalid
-      chain=input action=drop connection-state=invalid 
-
- 3    ;;; defconf: accept ICMP
-      chain=input action=accept protocol=icmp 
-
- 4    ;;; defconf: drop all not coming from LAN
-      chain=input action=drop in-interface-list=!LAN 
-
- 5    ;;; defconf: accept in ipsec policy
-      chain=forward action=accept ipsec-policy=in,ipsec 
-
- 6    ;;; defconf: accept out ipsec policy
-      chain=forward action=accept ipsec-policy=out,ipsec 
-
- 7    ;;; defconf: fasttrack
-      chain=forward action=fasttrack-connection 
-      connection-state=established,related 
-
- 8    ;;; defconf: accept established,related, untracked
-      chain=forward action=accept 
-      connection-state=established,related,untracked 
-
- 9    ;;; defconf: drop invalid
-      chain=forward action=drop connection-state=invalid 
-
-10    ;;; defconf:  drop all from WAN not DSTNATed
-      chain=forward action=drop connection-state=new 
-      connection-nat-state=!dstnat in-interface-list=WAN 
-
-[9999B[admin@MikroTik] > 
---- TX 13:52:10 ---
-/ip address print without-paging
---- RX 13:52:10 ---
-/ip address print without-paging
-Flags: X - disabled, I - invalid, D - dynamic 
- #   ADDRESS            NETWORK         INTERFACE                              
- 0   172.16.1.119/24    172.16.1.0      ether1                                 
- 1   172.16.111.254/24  172.16.111.0    ether2                                 
-
-[9999B[admin@MikroTik] > 
---- TX 13:52:11 ---
-/ip route print without-paging
---- RX 13:52:11 ---
-/ip route print without-paging
-Flags: X - disabled, A - active, D - dynamic, 
-C - connect, S - static, r - rip, b - bgp, o - ospf, m - mme, 
-B - blackhole, U - unreachable, P - prohibit 
- #      DST-ADDRESS        PREF-SRC        GATEWAY            DISTANCE
- 0 A S  0.0.0.0/0                          172.16.1.254              1
- 1 ADC  172.16.1.0/24      172.16.1.119    ether1                    0
- 2 A S  172.16.110.0/24                    172.16.111.253            1
- 3 ADC  172.16.111.0/24    172.16.111.254  bridge                    0
-
-[9999B[admin@MikroTik] > 
---- TX 13:52:11 ---
-/ip firewall nat print without-paging
---- RX 13:52:11 ---
-/ip firewall nat print without-paging
-Flags: X - disabled, I - invalid, D - dynamic 
- 0    ;;; defconf: masquerade
-      chain=srcnat action=masquerade out-interface-list=WAN 
-      ipsec-policy=out,none 
-
-[9999B[admin@MikroTik] > 
---- TX 13:52:11 ---
-/interface ethernet print without-paging
---- RX 13:52:12 ---
-/interface ethernet print without-paging
-Flags: X - disabled, R - running, S - slave 
- #    NAME              MTU MAC-ADDRESS       ARP             SWITCH           
- 0 R  ether1           1500 74:4D:28:EB:24:06 enabled         switch1          
- 1 RS ether2           1500 74:4D:28:EB:24:07 enabled         switch1          
- 2  S ether3           1500 74:4D:28:EB:24:08 enabled         switch1          
- 3  S ether4           1500 74:4D:28:EB:24:09 enabled         switch1          
- 4  S ether5           1500 74:4D:28:EB:24:0A enabled         switch1          
- 5  S ether6           1500 74:4D:28:EB:24:0C enabled         switch2          
- 6  S ether7           1500 74:4D:28:EB:24:0D enabled         switch2          
- 7  S ether8           1500 74:4D:28:EB:24:0E enabled         switch2          
- 8  S ether9           1500 74:4D:28:EB:24:0F enabled         switch2          
- 9  S ether10          1500 74:4D:28:EB:24:10 enabled         switch2          
-10  S sfp1             1500 74:4D:28:EB:24:0B enabled        
-
-[9999B[admin@MikroTik] > 
---- TX 13:52:12 ---
-/ping 172.16.1.254 count=3
---- RX 13:52:15 ---
-/ping 172.16.1.254 count=3
-  SEQ HOST                                     SIZE TTL TIME  STATUS           
-    0 172.16.1.254                                            timeout          
-    1 172.16.1.254                                            timeout          
-    2 172.16.1.254                                            timeout          
-    sent=3 received=0 packet-loss=100% 
-
-[9999B[admin@MikroTik] > 
---- TX 13:52:15 ---
-/ping 172.16.111.1 count=3
---- RX 13:52:17 ---
-/ping 172.16.111.1 count=3
-  SEQ HOST                                     SIZE TTL TIME  STATUS           
-    0 172.16.111.1                               56  64 0ms  
-    1 172.16.111.1                               56  64 0ms  
-    2 172.16.111.1                               56  64 0ms  
-    sent=3 received=3 packet-loss=0% min-rtt=0ms avg-rtt=0ms max-rtt=0ms 
-
-[9999B[admin@MikroTik] > 
---- TX 13:52:17 ---
-/ping 172.16.110.1 count=3
---- RX 13:52:20 ---
-/ping 172.16.110.1 count=3
-  SEQ HOST                                     SIZE TTL TIME  STATUS           
-    0 172.16.110.1                               56  63 0ms  
-    1 172.16.110.1                               56  63 0ms  
-    2 172.16.110.1                               56  63 0ms  
-    sent=3 received=3 packet-loss=0% min-rtt=0ms avg-rtt=0ms max-rtt=0ms 
-
-[9999B[admin@MikroTik] > 
---- TX 13:53:15 ---
-
---- RX 13:53:18 ---
-
-[9999B[admin@MikroTik] > 
---- TX 13:53:18 ---
-
---- RX 13:53:18 ---
-
-[9999B[admin@MikroTik] > 
---- TX 13:53:18 ---
-/interface print without-paging
---- RX 13:53:19 ---
-/interface print without-paging
-Flags: D - dynamic, X - disabled, R - running, S - slave 
- #     NAME                                TYPE       ACTUAL-MTU L2MTU
- 0  R  ether1                              ether            1500  1598
- 1  RS ether2                              ether            1500  1598
- 2   S ether3                              ether            1500  1598
- 3   S ether4                              ether            1500  1598
- 4   S ether5                              ether            1500  1598
- 5   S ether6                              ether            1500  1598
- 6   S ether7                              ether            1500  1598
- 7   S ether8                              ether            1500  1598
- 8   S ether9                              ether            1500  1598
- 9   S ether10                             ether            1500  1598
-10   S sfp1                                ether            1500  1600
-11  R  ;;; defconf
-       bridge                              bridge           1500  1598
-
-[9999B[admin@MikroTik] > 
---- TX 13:53:19 ---
-/system reset-configuration no-defaults=yes skip-backup=yes
---- RX 13:53:27 ---
-/system reset-configuration no-defaults=yes skip-backup=yes
-Dangerous! Reset anyway? [y/N]: 
-
---- TX 13:53:27 ---
-y
---- RX 13:53:30 ---
-y
-system configuration will be reset
-
-
-Rebooting...
-Stopping services...
-7[;25r8Restarting system.
-
---- TX 13:53:30 ---
-
---- RX 13:53:36 ---
-
-
-RouterBOOT booter 6.43.16
-
-RouterBOARD 3011UiAS
-
-CPU frequency: 1400 MHz
-  Memory size: 1024 MiB
-    NAND size: 128 MiB
-
-Press any key within 2 seconds to enter setup..
-
-loading kernel...
---- TX 13:54:36 ---
-
---- RX 13:54:39 ---
-
-[1;1H[H[JcMikroTik 6.43.16 (long-term)
-MikroTik Login: 
---- TX 13:54:39 ---
-admin+ct
---- RX 13:54:42 ---
-admin+ct
-Password: 
---- TX 13:54:42 ---
-
---- RX 13:54:43 ---
-
-
-
-
-
-
-
-
-
-  MMM      MMM       KKK                          TTTTTTTTTTT      KKK
-  MMMM    MMMM       KKK                          TTTTTTTTTTT      KKK
-  MMM MMMM MMM  III  KKK  KKK  RRRRRR     OOOOOO      TTT     III  KKK  KKK
-  MMM  MM  MMM  III  KKKKK     RRR  RRR  OOO  OOO     TTT     III  KKKKK
-  MMM      MMM  III  KKK KKK   RRRRRR    OOO  OOO     TTT     III  KKK KKK
-  MMM      MMM  III  KKK  KKK  RRR  RRR   OOOOOO      TTT     III  KKK  KKK
-
-  MikroTik RouterOS 6.43.16 (c) 1999-2018       http://www.mikrotik.com/
-
-[?]             Gives the list of available commands
-command [?]     Gives help on the command and list of arguments
-
-[Tab]           Completes the command/word. If the input is ambiguous,
-                a second [Tab] gives possible options
-
-/               Move up to base level
-..              Move up one level
-/command        Use command at the base level
-[9999B[9999B[9999B[admin@MikroTik] > 
---- TX 13:54:43 ---
-
---- RX 13:54:43 ---
-[admin@MikroTik] > [K
-[9999B[admin@MikroTik] > 
---- TX 13:54:43 ---
-/ip address add address=172.16.1.119/24 interface=ether1
---- RX 13:54:43 ---
-/ip address add address=172.16.1.119/24 interface=ether1
-[9999B[admin@MikroTik] > 
---- TX 13:54:43 ---
-/ip address add address=172.16.111.254/24 interface=ether2
---- RX 13:54:44 ---
-/ip address add address=172.16.111.254/24 interface=ether2
-[9999B[admin@MikroTik] > 
---- TX 13:54:44 ---
-/ip route add dst-address=0.0.0.0/0 gateway=172.16.1.254
---- RX 13:54:44 ---
-/ip route add dst-address=0.0.0.0/0 gateway=172.16.1.254
-[9999B[admin@MikroTik] > 
---- TX 13:54:44 ---
-/ip route add dst-address=172.16.110.0/24 gateway=172.16.111.253
---- RX 13:54:44 ---
-/ip route add dst-address=172.16.110.0/24 gateway=172.16.111.
-253
-[9999B[admin@MikroTik] > 
---- TX 13:54:44 ---
-/ip firewall nat add chain=srcnat action=masquerade out-interface=ether1
---- RX 13:54:45 ---
-/ip firewall nat add chain=srcnat action=masquerade out-inter
-face=ether1
-[9999B[admin@MikroTik] > 
---- TX 13:54:45 ---
-/ip address print without-paging
---- RX 13:54:46 ---
-/ip address print without-paging
-Flags: X - disabled, I - invalid, D - dynamic 
- #   ADDRESS            NETWORK         INTERFACE                              
- 0   172.16.1.119/24    172.16.1.0      ether1                                 
- 1   172.16.111.254/24  172.16.111.0    ether2                                 
-
-[9999B[admin@MikroTik] > 
---- TX 13:54:46 ---
-/ip route print without-paging
---- RX 13:54:46 ---
-/ip route print without-paging
-Flags: X - disabled, A - active, D - dynamic, 
-C - connect, S - static, r - rip, b - bgp, o - ospf, m - mme, 
-B - blackhole, U - unreachable, P - prohibit 
- #      DST-ADDRESS        PREF-SRC        GATEWAY            DISTANCE
- 0 A S  0.0.0.0/0                          172.16.1.254              1
- 1 ADC  172.16.1.0/24      172.16.1.119    ether1                    0
- 2 A S  172.16.110.0/24                    172.16.111.253            1
- 3 ADC  172.16.111.0/24    172.16.111.254  ether2                    0
-
-[9999B[admin@MikroTik] > 
---- TX 13:54:46 ---
-/ip firewall nat print without-paging
---- RX 13:54:46 ---
-/ip firewall nat print without-paging
-Flags: X - disabled, I - invalid, D - dynamic 
- 0    chain=srcnat action=masquerade out-interface=ether1 
-
-[9999B[admin@MikroTik] > 
---- TX 13:54:46 ---
-/ip firewall filter print without-paging
---- RX 13:54:47 ---
-/ip firewall filter print without-paging
-Flags: X - disabled, I - invalid, D - dynamic 
-
-[9999B[admin@MikroTik] > 
---- TX 13:54:47 ---
-/interface bridge print without-paging
---- RX 13:54:47 ---
-/interface bridge print without-paging
-Flags: X - disabled, R - running 
-
-[9999B[admin@MikroTik] > 
---- TX 13:54:47 ---
-/interface ethernet print without-paging
---- RX 13:54:48 ---
-/interface ethernet print without-paging
-Flags: X - disabled, R - running, S - slave 
- #    NAME              MTU MAC-ADDRESS       ARP             SWITCH           
- 0 R  ether1           1500 74:4D:28:EB:24:06 enabled         switch1          
- 1 R  ether2           1500 74:4D:28:EB:24:07 enabled         switch1          
- 2    ether3           1500 74:4D:28:EB:24:08 enabled         switch1          
- 3    ether4           1500 74:4D:28:EB:24:09 enabled         switch1          
- 4    ether5           1500 74:4D:28:EB:24:0A enabled         switch1          
- 5    ether6           1500 74:4D:28:EB:24:0C enabled         switch2          
- 6    ether7           1500 74:4D:28:EB:24:0D enabled         switch2          
- 7    ether8           1500 74:4D:28:EB:24:0E enabled         switch2          
- 8    ether9           1500 74:4D:28:EB:24:0F enabled         switch2          
- 9    ether10          1500 74:4D:28:EB:24:10 enabled         switch2          
-10    sfp1             1500 74:4D:28:EB:24:0B enabled        
-
-[9999B[admin@MikroTik] > 
---- TX 13:54:48 ---
-/ping 172.16.1.254 count=3
---- RX 13:54:51 ---
-/ping 172.16.1.254 count=3
-  SEQ HOST                                     SIZE TTL TIME  STATUS           
-    0 172.16.1.254                                            timeout          
-    1 172.16.1.254                                            timeout          
-    2 172.16.1.119                               84  64 987ms host unreachable 
-    sent=3 received=0 packet-loss=100% 
-
-[9999B[admin@MikroTik] > 
---- TX 13:54:51 ---
-/ping 172.16.1.10 count=3
---- RX 13:54:53 ---
-/ping 172.16.1.10 count=3
-  SEQ HOST                                     SIZE TTL TIME  STATUS           
-    0 172.16.1.10                                56  64 0ms  
-    1 172.16.1.10                                56  64 0ms  
-    2 172.16.1.10                                56  64 0ms  
-    sent=3 received=3 packet-loss=0% min-rtt=0ms avg-rtt=0ms max-rtt=0ms 
-
-[9999B[admin@MikroTik] > 
---- TX 13:54:53 ---
-/ip arp print without-paging
---- RX 13:54:54 ---
-/ip arp print without-paging
-Flags: X - disabled, I - invalid, H - DHCP, D - dynamic, P - published, 
-C - complete 
- #    ADDRESS         MAC-ADDRESS       INTERFACE                              
- 0 DC 172.16.1.10     FC:34:97:BE:AA:BF ether1                                 
- 1 D  172.16.1.254                      ether1                                 
-
-[9999B[admin@MikroTik] > 
---- TX 14:11:00 ---
-/ip firewall nat disable 0
---- RX 14:11:00 ---
-/ip firewall nat disable 0
-[9999B[admin@MikroTik] > 
---- TX 14:11:00 ---
-/ip firewall nat print without-paging
---- RX 14:11:06 ---
-/ip firewall nat print without-paging
-Flags: X - disabled, I - invalid, D - dynamic 
- 0 X  chain=srcnat action=masquerade out-interface=ether1 
-
-[9999B[admin@MikroTik] > 
---- TX 14:12:30 ---
-/ip firewall nat enable 0
---- RX 14:12:30 ---
-/ip firewall nat enable 0
-[9999B[admin@MikroTik] > 
---- TX 14:12:30 ---
-/ip firewall nat print without-paging
---- RX 14:12:30 ---
-/ip firewall nat print without-paging
-Flags: X - disabled, I - invalid, D - dynamic 
- 0    chain=srcnat action=masquerade out-interface=ether1 
-
-[9999B[admin@MikroTik] > 
---- TX 14:13:49 ---
-/ip firewall nat print without-paging
---- RX 14:13:49 ---
-/ip firewall nat print without-paging
-Flags: X - disabled, I - invalid, D - dynamic 
- 0    chain=srcnat action=masquerade out-interface=ether1 
-
-[9999B[admin@MikroTik] > 
---- TX 14:15:26 ---
-/ip firewall nat print without-paging
---- RX 14:15:26 ---
-/ip firewall nat print without-paging
-Flags: X - disabled, I - invalid, D - dynamic 
- 0    chain=srcnat action=masquerade out-interface=ether1 
-
-[9999B[admin@MikroTik] > 
---- TX 14:16:08 ---
-/ip firewall nat print without-paging
---- RX 14:16:09 ---
-/ip firewall nat print without-paging
-Flags: X - disabled, I - invalid, D - dynamic 
- 0    chain=srcnat action=masquerade out-interface=ether1 
-
-[9999B[admin@MikroTik] > 
---- TX 14:27:57 ---
-/export
---- RX 14:27:59 ---
-/export
-# jan/02/1970 00:34:17 by RouterOS 6.43.16
-# software id = 72V4-MVDM
-#
-# model = RouterBOARD 3011UiAS
-# serial number = B88D0A7DC2CA
-/interface wireless security-profiles
-set [ find default=yes ] supplicant-identity=MikroTik
-/ip address
-add address=172.16.1.119/24 interface=ether1 network=172.16.1.0
-add address=172.16.111.254/24 interface=ether2 network=172.16.111.0
-/ip firewall nat
-add action=masquerade chain=srcnat out-interface=ether1
-/ip route
-add distance=1 gateway=172.16.1.254
-add distance=1 dst-address=172.16.110.0/24 gateway=172.16.111.253
-[9999B[admin@MikroTik] > 

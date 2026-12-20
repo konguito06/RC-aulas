@@ -1,4 +1,0 @@
-/ip firewall filter print without-paging
-Flags: X - disabled, I - invalid, D - dynamic 
-
-[admin@MikroTik] > 

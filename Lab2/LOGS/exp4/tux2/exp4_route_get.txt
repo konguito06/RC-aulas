@@ -1,2 +1,0 @@
-172.16.110.1 via 172.16.111.253 dev if_e1 src 172.16.111.1 uid 1001 
-    cache <redirected> expires 263sec 

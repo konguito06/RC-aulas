@@ -1,5 +1,0 @@
-/ip firewall nat print without-paging
-Flags: X - disabled, I - invalid, D - dynamic 
- 0 X  chain=srcnat action=masquerade out-interface=ether1 
-
-[admin@MikroTik] > 

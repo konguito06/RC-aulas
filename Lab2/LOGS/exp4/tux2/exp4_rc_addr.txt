@@ -1,7 +1,0 @@
-/ip address print without-paging
-Flags: X - disabled, I - invalid, D - dynamic 
- #   ADDRESS            NETWORK         INTERFACE                              
- 0   172.16.1.119/24    172.16.1.0      ether1                                 
- 1   172.16.111.254/24  172.16.111.0    ether2                                 
-
-[admin@MikroTik] > 
