@@ -1,8 +1,0 @@
-if_e1: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 1500
-        inet 172.16.111.1  netmask 255.255.255.0  broadcast 172.16.111.255
-        ether ec:75:0c:c2:17:51  txqueuelen 1000  (Ethernet)
-        RX packets 9007288  bytes 13632605090 (13.6 GB)
-        RX errors 0  dropped 0  overruns 0  frame 0
-        TX packets 523571  bytes 34891560 (34.8 MB)
-        TX errors 0  dropped 14 overruns 0  carrier 0  collisions 0
-
