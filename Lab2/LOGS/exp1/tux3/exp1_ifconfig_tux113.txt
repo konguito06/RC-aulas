@@ -1,0 +1,35 @@
+docker0: flags=4099<UP,BROADCAST,MULTICAST>  mtu 1500
+        inet 172.17.0.1  netmask 255.255.0.0  broadcast 172.17.255.255
+        ether f2:23:74:04:86:0f  txqueuelen 0  (Ethernet)
+        RX packets 0  bytes 0 (0.0 B)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 0  bytes 0 (0.0 B)
+        TX errors 0  dropped 908 overruns 0  carrier 0  collisions 0
+
+if_e1: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 1500
+        inet 172.16.110.1  netmask 255.255.255.0  broadcast 172.16.110.255
+        ether ec:75:0c:c2:3c:7b  txqueuelen 1000  (Ethernet)
+        RX packets 9007776  bytes 13632647718 (13.6 GB)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 856120  bytes 57079616 (57.0 MB)
+        TX errors 0  dropped 45 overruns 0  carrier 0  collisions 0
+
+if_mng: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 1500
+        inet 10.227.20.113  netmask 255.255.255.0  broadcast 10.227.20.255
+        inet6 fe80::5ef9:ddff:fe70:9744  prefixlen 64  scopeid 0x20<link>
+        ether 5c:f9:dd:70:97:44  txqueuelen 1000  (Ethernet)
+        RX packets 2292997  bytes 485131184 (485.1 MB)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 401319  bytes 194584730 (194.5 MB)
+        TX errors 0  dropped 1 overruns 0  carrier 0  collisions 0
+        device interrupt 20  memory 0xf7e00000-f7e20000  
+
+lo: flags=73<UP,LOOPBACK,RUNNING>  mtu 65536
+        inet 127.0.0.1  netmask 255.0.0.0
+        inet6 ::1  prefixlen 128  scopeid 0x10<host>
+        loop  txqueuelen 1000  (Local Loopback)
+        RX packets 6256  bytes 715304 (715.3 KB)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 6256  bytes 715304 (715.3 KB)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
