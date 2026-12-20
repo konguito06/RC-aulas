@@ -1,0 +1,16 @@
+PING 172.16.110.254 (172.16.110.254) 56(84) bytes of data.
+64 bytes from 172.16.110.254: icmp_seq=1 ttl=64 time=0.290 ms
+64 bytes from 172.16.110.254: icmp_seq=2 ttl=64 time=0.296 ms
+64 bytes from 172.16.110.254: icmp_seq=3 ttl=64 time=0.196 ms
+64 bytes from 172.16.110.254: icmp_seq=4 ttl=64 time=0.283 ms
+64 bytes from 172.16.110.254: icmp_seq=5 ttl=64 time=0.184 ms
+
+--- 172.16.110.254 ping statistics ---
+5 packets transmitted, 5 received, 0% packet loss, time 4058ms
+rtt min/avg/max/mdev = 0.184/0.249/0.296/0.049 ms
+PING 172.16.111.1 (172.16.111.1) 56(84) bytes of data.
+From 193.136.25.81 icmp_seq=5 Packet filtered
+
+--- 172.16.111.1 ping statistics ---
+5 packets transmitted, 0 received, +1 errors, 100% packet loss, time 4119ms
+
