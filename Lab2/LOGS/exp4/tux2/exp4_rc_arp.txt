@@ -1,0 +1,8 @@
+/ip arp print without-paging
+Flags: X - disabled, I - invalid, H - DHCP, D - dynamic, P - published, 
+C - complete 
+ #    ADDRESS         MAC-ADDRESS       INTERFACE                              
+ 0 DC 172.16.1.10     FC:34:97:BE:AA:BF ether1                                 
+ 1 D  172.16.1.254                      ether1                                 
+
+[admin@MikroTik] > 

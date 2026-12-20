@@ -1,0 +1,8 @@
+/ping 172.16.1.254 count=3
+  SEQ HOST                                     SIZE TTL TIME  STATUS           
+    0 172.16.1.254                                            timeout          
+    1 172.16.1.254                                            timeout          
+    2 172.16.1.119                               84  64 987ms host unreachable 
+    sent=3 received=0 packet-loss=100% 
+
+[admin@MikroTik] > 

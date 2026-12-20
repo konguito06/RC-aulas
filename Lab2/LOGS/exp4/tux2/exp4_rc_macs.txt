@@ -1,0 +1,16 @@
+/interface ethernet print without-paging
+Flags: X - disabled, R - running, S - slave 
+ #    NAME              MTU MAC-ADDRESS       ARP             SWITCH           
+ 0 R  ether1           1500 74:4D:28:EB:24:06 enabled         switch1          
+ 1 R  ether2           1500 74:4D:28:EB:24:07 enabled         switch1          
+ 2    ether3           1500 74:4D:28:EB:24:08 enabled         switch1          
+ 3    ether4           1500 74:4D:28:EB:24:09 enabled         switch1          
+ 4    ether5           1500 74:4D:28:EB:24:0A enabled         switch1          
+ 5    ether6           1500 74:4D:28:EB:24:0C enabled         switch2          
+ 6    ether7           1500 74:4D:28:EB:24:0D enabled         switch2          
+ 7    ether8           1500 74:4D:28:EB:24:0E enabled         switch2          
+ 8    ether9           1500 74:4D:28:EB:24:0F enabled         switch2          
+ 9    ether10          1500 74:4D:28:EB:24:10 enabled         switch2          
+10    sfp1             1500 74:4D:28:EB:24:0B enabled        
+
+[admin@MikroTik] > 
