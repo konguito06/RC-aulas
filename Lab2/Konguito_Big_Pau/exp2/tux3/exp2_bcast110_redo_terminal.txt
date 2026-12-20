@@ -1,0 +1,16 @@
+WARNING: pinging broadcast address
+PING 172.16.110.255 (172.16.110.255) 56(84) bytes of data.
+64 bytes from 172.16.110.1: icmp_seq=1 ttl=64 time=0.070 ms
+64 bytes from 172.16.110.254: icmp_seq=1 ttl=64 time=0.273 ms
+64 bytes from 172.16.110.1: icmp_seq=2 ttl=64 time=0.049 ms
+64 bytes from 172.16.110.254: icmp_seq=2 ttl=64 time=0.317 ms
+64 bytes from 172.16.110.1: icmp_seq=3 ttl=64 time=0.060 ms
+64 bytes from 172.16.110.254: icmp_seq=3 ttl=64 time=0.297 ms
+64 bytes from 172.16.110.1: icmp_seq=4 ttl=64 time=0.065 ms
+64 bytes from 172.16.110.254: icmp_seq=4 ttl=64 time=0.327 ms
+64 bytes from 172.16.110.1: icmp_seq=5 ttl=64 time=0.062 ms
+64 bytes from 172.16.110.254: icmp_seq=5 ttl=64 time=0.319 ms
+
+--- 172.16.110.255 ping statistics ---
+5 packets transmitted, 5 received, +5 duplicates, 0% packet loss, time 4103ms
+rtt min/avg/max/mdev = 0.049/0.183/0.327/0.123 ms

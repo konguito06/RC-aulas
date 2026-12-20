@@ -1,0 +1,2 @@
+mkdir -p bin
+gcc -Wall -Wextra -O2 -o bin/download src/ftp.c src/main.c src/url.c
