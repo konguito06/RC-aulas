@@ -56,9 +56,9 @@ Do servidor do laboratório, `ftp.netlab.fe.up.pt`, descarregámos no tux113 o f
 #figure(placement: top, image("fig/app.png", width: 66%), caption: [Saída da aplicação no tux113 (`>` enviado, `<` recebido).]) <app>
 
 = Parte 2: Configuração e análise da rede
-A @topo mostra a rede final, desenhada como o caminho do tux113 até ao servidor. As experiências constroem-na da esquerda para a direita. Os tux têm ainda a interface `if_mng` na rede de gestão 10.227.20.0/24, por onde sai a rota predefinida.
+A @topo mostra a rede final, com as duas bridges no switch e as máquinas ligadas a cada uma. Os tux têm ainda a interface `if_mng` na rede de gestão 10.227.20.0/24, por onde sai a rota predefinida.
 
-#figure(image("fig/rede.svg", width: 100%), caption: [Rede final da bancada 11, com endereços IP e MAC e portas do switch.]) <topo>
+#figure(image("fig/rede.svg", width: 100%), caption: [Rede final da bancada 11. Junto a cada ligação estão a porta do switch e o fim do endereço IP.]) <topo>
 
 == Experiência 1: Configurar uma rede IP
 #obj Ligar tux113 e tux114 pelo switch na rede 172.16.110.0/24 e observar como um _host_ descobre o MAC de outro. #cmd `ifconfig if_e1 172.16.110.1/24` no tux113 e `172.16.110.254/24` no tux114; `route -n`, `arp -a`, `arp -d 172.16.110.254` e `ping` no tux113. O ping teve 0% de perdas e RTT médio de 0,255 ms.
@@ -137,7 +137,7 @@ O RC envia o redirect («Redirect for host», novo gateway 172.16.111.253) porqu
 O primeiro Echo Request (trama 7) só sai depois da resposta A, porque antes disso o tux113 não sabe o IP de destino.
 
 == Experiência 6: Ligações TCP
-#obj Na rede completa, observar as ligações TCP da nossa aplicação e o efeito de duas transferências simultâneas. Usámos a transferência da secção 2.3 e a de `pub/ubuntu-26.04-desktop-amd64.iso` (6 518 974 464 bytes), iniciada no tux113 e, 35 s depois, no tux112. A do tux112 terminou com sucesso e a do tux113 foi interrompida aos 92 s, antes do fim. #cmd `make` e `./bin/download ftp://ftp.netlab.fe.up.pt/pub/ubuntu-26.04-desktop-amd64.iso`, com o Wireshark a capturar em `if_e1` dos dois tux.
+#obj Na rede completa, observar as ligações TCP da nossa aplicação e o efeito de duas transferências simultâneas. Usámos a transferência da secção 2.3 e a de `pub/ubuntu-26.04-desktop-amd64.iso` (6 518 974 464 bytes), iniciada no tux113 e, 35 s depois, no tux112. A do tux112 terminou com sucesso e a do tux113 foi interrompida ao fim de 92 s, antes de acabar. #cmd `make` e `./bin/download ftp://ftp.netlab.fe.up.pt/pub/ubuntu-26.04-desktop-amd64.iso`, com o Wireshark a capturar em `if_e1` dos dois tux.
 
 #q[Quantas ligações TCP abre a aplicação? Em qual vai a informação de controlo?] Duas (@synfin): a de controlo, da porta 57090 para a 21, com os comandos e respostas FTP, e a de dados, da 50074 para a 33283 anunciada no 227, só com o ficheiro.
 
@@ -158,7 +158,7 @@ A retransmissão chega 1,7 ms depois do terceiro duplicado, cerca de um RTT. Med
 #q[Como evoluiu o débito? É coerente com o mecanismo?] É coerente, dentro do que se vê numa captura feita no recetor:
 - _Arranque._ Na transferência pequena chegam 10 segmentos (tramas 28–30), depois 20 (32–36) e depois 40 (38–44), tudo em 2 ms. É a duplicação do _slow start_, a partir da janela inicial de 10 [11].
 - _Regime estável._ Sozinho, o tux113 mantém 529~Mbit/s (@thr). A janela do recetor não é o limite, porque a esse débito e com 1,8 ms de RTT há cerca de 120 kB em trânsito, e o tux113 anunciava 1,1 MB.
-- _Paragem de 1,9 s, perto dos 25 s._ Deve-se ao controlo de fluxo. O tux113 anunciou janela zero (trama 237978), o servidor sondou-o (237979 e 237981) e recomeçou quando a janela abriu (237983). A aplicação deixou de ler o socket, talvez à espera do disco, o que as capturas não permitem confirmar.
+- _Paragem de 1,9 s, perto dos 34 s._ Deve-se ao controlo de fluxo. O tux113 anunciou janela zero (trama 237978), o servidor sondou-o (237979 e 237981) e recomeçou quando a janela abriu (237983). A aplicação deixou de ler o socket, talvez à espera do disco, o que as capturas não permitem confirmar.
 
 #q[O débito é perturbado por uma segunda ligação? Como?] Sim. Enquanto as duas estiveram ativas, o débito do tux113 desceu 40%. Quando o tux113 parou, o tux112 subiu de 521 para 930~Mbit/s, perto do máximo de TCP em Gigabit Ethernet, cerca de 940 (@fases6).
 
@@ -168,7 +168,7 @@ A retransmissão chega 1,7 ms depois do terceiro duplicado, cerca de um RTT. Med
   [Os dois], [56,2 s], [318], [521], [0,101%], [0,110%],
   [Só tux112], [24,6 s], [–], [930], [–], [0,028%],
 ), caption: [Débito médio de dados TCP (sem a pausa de 1,9 s) e fração de segmentos retransmitidos.]) <fases6>
-#figure(placement: auto, image("fig/thr.svg", width: 100%), caption: [Débito (intervalos de 0,5 s) e retransmissões por segundo (médias de 2 s) nos dois tux.]) <thr>
+#figure(placement: auto, image("fig/thr.svg", width: 86%), caption: [Em cima, débito no I/O Graphs do Wireshark (com cabeçalhos; etiquetas nossas). Em baixo, retransmissões por segundo contadas nas capturas (médias de 2 s).]) <thr>
 
 Numa execução anterior, em que os dois pararam quase ao mesmo tempo, os valores foram semelhantes: o tux113 desceu de 531 para 317~Mbit/s, com o tux112 a 528.
 
